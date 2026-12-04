@@ -26,10 +26,8 @@ export default {
 
 // import type { JsonWebKey } from "@cloudflare/workers-types/experimental/index.js";
 
-export const { default: Redirect } = await import(
-	"@codeeditorland/common/Target/Function/Redirect.js"
-);
+export const { default: Redirect } =
+	await import("@codeeditorland/common/Target/Function/Redirect.js");
 
-export const { default: Response } = await import(
-	"@codeeditorland/common/Target/Function/Response.js"
-);
+export const { default: Response } =
+	await import("@codeeditorland/common/Target/Function/Response.js");

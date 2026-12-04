@@ -12,8 +12,8 @@ npm install -D -E @codeeditorland/ingress
 
 ## Changelog&#x2001;📜
 
-Stay updated with our progress! See
-[`CHANGELOG.md`](CHANGELOG.md) for a history of changes.
+Stay updated with our progress! See [`CHANGELOG.md`](CHANGELOG.md) for a history
+of changes.
 
 ## Funding & Acknowledgements&#x2001;🙏🏻
 
